@@ -26,7 +26,7 @@ import { AuthService } from '../core/auth.service';
         <mat-card-header>
           <mat-icon mat-card-avatar class="auth-logo">restaurant</mat-icon>
           <mat-card-title>MealPlan Admin</mat-card-title>
-          <mat-card-subtitle>Subscription delivery portal — portfolio demo</mat-card-subtitle>
+          <mat-card-subtitle>Subscription delivery portal</mat-card-subtitle>
         </mat-card-header>
         <mat-card-content>
           <form [formGroup]="form" (ngSubmit)="submit()">
