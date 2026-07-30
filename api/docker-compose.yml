@@ -1,0 +1,19 @@
+# Optional MySQL variant — matches the production shape (the default local run uses SQLite).
+# Usage:
+#   docker compose up -d
+#   DB_TYPE=mysql npm run start:dev
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: mealplan_demo
+      MYSQL_USER: mealplan
+      MYSQL_PASSWORD: mealplan-demo-password
+      MYSQL_ROOT_PASSWORD: mealplan-demo-root
+    ports:
+      - '3306:3306'
+    volumes:
+      - mysql-data:/var/lib/mysql
+
+volumes:
+  mysql-data:

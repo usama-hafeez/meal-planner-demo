@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+*.sqlite
+.env
+.DS_Store
+
+# internal planning doc — not part of the public demo
+MEALPLAN_DEMO_PLAN.md
