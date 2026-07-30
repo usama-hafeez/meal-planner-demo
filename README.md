@@ -1,4 +1,4 @@
-# MealPlan — Subscription Delivery Admin (Portfolio Demo)
+# MealPlan — Subscription Delivery Admin
 
 A full-stack admin portal for a fictional meal-subscription delivery business:
 compose meal **plans** from products, manage **delivery slots**, track **orders**
